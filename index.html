@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1><i class="ri-todo-line"></i> Task Manager</h1>
+
+        <button id="themeBtn">
+            <i class="ri-moon-line"></i>
+        </button>
+
+    </header>
+
+    <main class="container">
+        <section class="form-box">
+            <form id="taskForm">
+                <input type="text" id="taskInput" placeholder="Enter your task..." required>
+                <button type="submit" id="addBtn">
+                    <i class="ri-add-line"></i>
+                    Add
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="toolbar">
+
+            <input type="text" id="search" placeholder=" Search task...">
+
+            <select id="filter">
+
+                <option value="all">All Tasks</option>
+
+                <option value="pending">
+                    Pending
+                </option>
+
+                <option value="completed">
+                    Completed
+                </option>
+
+            </select>
+
+        </section>
+
+
+        <section class="stats">
+
+            <div class="card">
+                <h2 id="total">0</h2>
+                <p>Total</p>
+
+            </div>
+
+            <div class="card">
+                <h2 id="pending">0</h2>
+                <p>Pending</p>
+
+            </div>
+
+            <div class="card">
+                <h2 id="completed">0</h2>
+                <p>Completed</p>
+
+            </div>
+
+        </section>
+
+        <section>
+            <ul id="taskList"></ul>
+        </section>
+
+    </main>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
