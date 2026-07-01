@@ -105,8 +105,3 @@ A simple and responsive Task Manager application built using **HTML**, **CSS**, 
 
 **Pratik Singh**
 
----
-
-## 📄 License
-
-This project is created for educational purposes and is free to use.
